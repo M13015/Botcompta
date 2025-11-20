@@ -1,0 +1,16 @@
+{
+  "name": "botcompta",
+  "version": "1.0.0",
+  "description": "Bot Discord pour la comptabilité",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "TonNom",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.25.0",
+    "dotenv": "^17.2.3"
+  }
+}

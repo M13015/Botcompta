@@ -1,0 +1,26 @@
+{
+  "depenses": [
+    {
+      "montant": 500,
+      "desc": "Boissons"
+    }
+  ],
+  "revenus": [
+    {
+      "montant": 20000,
+      "desc": "Départ"
+    }
+  ],
+  "taxes": [
+    {
+      "montant": 2000,
+      "desc": "gouv"
+    }
+  ],
+  "paies": [
+    {
+      "montant": 5000,
+      "employe": "jasontest"
+    }
+  ]
+}
